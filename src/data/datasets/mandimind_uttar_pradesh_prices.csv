@@ -1,0 +1,309 @@
+state,district,market,commodity,variety,grade,arrival_date,min_price,max_price,modal_price,price_record_valid
+Uttar Pradesh,Chitrakut,Karvi APMC,Paddy(Common),Other,FAQ,2026-12-16,4700.0,4700.0,4700.0,True
+Uttar Pradesh,Azamgarh,Azamgarh APMC,Paddy(Common),Common,FAQ,2026-12-16,2441.0,2441.0,2441.0,True
+Uttar Pradesh,Kanpur Dehat,Jhijhank APMC,Wheat,Dara,FAQ,2026-12-16,2600.0,2600.0,2600.0,True
+Uttar Pradesh,Agra,Fatehabad APMC,Potato,Other,FAQ,2026-12-16,500.0,500.0,500.0,True
+Uttar Pradesh,Bareilly,Anwala APMC,Carrot,Carrot,FAQ,2026-12-16,1400.0,1600.0,1500.0,True
+Uttar Pradesh,Bijnor,Chaandpur APMC,Wood,Other,FAQ,2026-12-16,500.0,500.0,500.0,True
+Uttar Pradesh,Agra,Jarar APMC,Potato,Other,FAQ,2026-12-16,500.0,500.0,500.0,True
+Uttar Pradesh,Kanpur,Kanpur(Grain) APMC,Paddy(Common),Common,FAQ,2026-12-16,2450.0,2450.0,2450.0,True
+Uttar Pradesh,Kanpur,Kanpur(Grain) APMC,Bajra(Pearl Millet/Cumbu),Other,FAQ,2026-12-16,2450.0,2450.0,2450.0,True
+Uttar Pradesh,Bareilly,Bareilly APMC,Wood,Other,FAQ,2026-12-16,755.0,755.0,755.0,True
+Uttar Pradesh,Barabanki,Barabanki APMC,Paddy(Basmati),SuperFine(Basmati),FAQ,2026-12-16,3200.0,3200.0,3200.0,True
+Uttar Pradesh,Barabanki,Barabanki APMC,Mentha Oil,Other,FAQ,2026-12-16,141000.0,141000.0,141000.0,True
+Uttar Pradesh,Basti,Basti APMC,Wood,Other,FAQ,2026-12-16,475.0,475.0,475.0,True
+Uttar Pradesh,Saharanpur,CHHUTMALPUR APMC,Pumpkin,Pumpkin,Local,2026-12-16,600.0,800.0,700.0,True
+Uttar Pradesh,Saharanpur,CHHUTMALPUR APMC,French Beans(Frasbean),French Beans (Frasbean),Local,2026-12-16,1000.0,1200.0,1100.0,True
+Uttar Pradesh,Sitapur,Viswan APMC,Chili Red,Other,FAQ,2026-12-16,7669.1,7669.1,7669.1,True
+Uttar Pradesh,Bulandshahar,Buland Shahr APMC,Potato,Other,FAQ,2026-12-16,600.0,600.0,600.0,True
+Uttar Pradesh,Jhansi,Gurusarai APMC,Groundnut,Other,FAQ,2026-12-16,6650.0,6650.0,6650.0,True
+Uttar Pradesh,Ghaziabad,Hapur APMC,Potato,Other,FAQ,2026-12-16,600.0,600.0,600.0,True
+Uttar Pradesh,Ghazipur,Jangipura APMC,Green Chilli,Other,FAQ,2026-12-16,1000.0,1000.0,1000.0,True
+Uttar Pradesh,Hardoi,Madhoganj APMC,Paddy(Common),Other,FAQ,2026-12-16,2100.0,2100.0,2100.0,True
+Uttar Pradesh,Hardoi,Madhoganj APMC,Paddy(Common),Common,FAQ,2026-12-16,2100.0,2100.0,2100.0,True
+Uttar Pradesh,Sonbhadra,Dudhi APMC,Pea Pod/Pea Cod/हरी मटर,Pea,Local,2026-12-16,2600.0,2800.0,2700.0,True
+Uttar Pradesh,Sonbhadra,Dudhi APMC,Tomato,Deshi,Local,2026-12-16,1800.0,2000.0,1900.0,True
+Uttar Pradesh,Gonda,Nawabganj APMC,Rice,Common,FAQ,2026-12-16,2500.0,2500.0,2500.0,True
+Uttar Pradesh,Balrampur,Panchpedwa APMC,Banana - Green,Banana - Green,FAQ,2026-12-16,1200.0,1500.0,1400.0,True
+Uttar Pradesh,Balrampur,Panchpedwa APMC,Wood,Other,FAQ,2026-12-16,500.0,500.0,500.0,True
+Uttar Pradesh,Hathras,Shadabad APMC,Raddish,Raddish,Small,2026-12-16,600.0,700.0,650.0,True
+Uttar Pradesh,Barabanki,Safdarganj APMC,Paddy(Common),Other,FAQ,2026-12-16,2200.0,2200.0,2200.0,True
+Uttar Pradesh,Khiri (Lakhimpur),Tikonia APMC,Pumpkin,Pumpkin,Local,2026-12-16,1120.0,1150.0,1130.0,True
+Uttar Pradesh,Balrampur,Tulsipur APMC,Brinjal,Round/Long,FAQ,2026-12-16,2210.0,2300.0,2240.0,True
+Uttar Pradesh,Kanpur,Baripaal APMC,Cucumbar(Kheera),Cucumbar,Medium,2026-12-16,1500.0,1800.0,1600.0,True
+Uttar Pradesh,Kanpur,Baripaal APMC,Carrot,Carrot,Medium,2026-12-16,1800.0,2000.0,1900.0,True
+Uttar Pradesh,Shahjahanpur,Powayan APMC,Potato,Other,FAQ,2026-12-16,600.0,600.0,600.0,True
+Uttar Pradesh,Bulandshahar,Gulavati APMC,Guava,Guava,Medium,2026-12-16,2100.0,2300.0,2200.0,True
+Uttar Pradesh,Bulandshahar,Gulavati APMC,Cauliflower,Cauliflower,FAQ,2026-12-16,2100.0,2300.0,2200.0,True
+Uttar Pradesh,Bulandshahar,Gulavati APMC,Carrot,Carrot,FAQ,2026-12-16,1100.0,1300.0,1200.0,True
+Uttar Pradesh,Bulandshahar,Gulavati APMC,Sweet Potato,Hosur Green,FAQ,2026-12-16,2100.0,2300.0,2200.0,True
+Uttar Pradesh,Etawah,Jasvantnagar APMC,Cabbage,Cabbage,Medium,2026-12-16,800.0,900.0,850.0,True
+Uttar Pradesh,Hardoi,Hardoi APMC,Wood,Other,FAQ,2026-12-16,950.0,950.0,950.0,True
+Uttar Pradesh,Jaunpur,Jaunpur APMC,Paddy(Common),Common,FAQ,2026-12-16,2500.0,2500.0,2500.0,True
+Uttar Pradesh,Badaun,Badayoun APMC,Potato,Other,FAQ,2026-12-16,900.0,900.0,900.0,True
+Uttar Pradesh,Amroha,Hasanpur APMC,Cabbage,Cabbage,Medium,2026-12-16,1450.0,1520.0,1500.0,True
+Uttar Pradesh,Amroha,Hasanpur APMC,Carrot,Carrot,Medium,2026-12-16,1450.0,1550.0,1500.0,True
+Uttar Pradesh,Khiri (Lakhimpur),Maigalganj APMC,Raddish,Raddish,FAQ,2026-12-16,900.0,930.0,915.0,True
+Uttar Pradesh,Khiri (Lakhimpur),Maigalganj APMC,Ridgeguard(Tori),Ridgeguard(Tori),FAQ,2026-12-16,1520.0,1560.0,1540.0,True
+Uttar Pradesh,Khiri (Lakhimpur),Maigalganj APMC,Carrot,Carrot,FAQ,2026-12-16,880.0,920.0,900.0,True
+Uttar Pradesh,Saharanpur,Gangoh APMC,Onion,Other,FAQ,2026-12-16,1310.0,1310.0,1310.0,True
+Uttar Pradesh,Agra,Fatehpur Sikri APMC,Tomato,Other,FAQ,2026-12-16,1700.0,1700.0,1700.0,True
+Uttar Pradesh,Shamli,Khandhla APMC,Grapes,Green,Medium,2026-12-16,3500.0,3560.0,3530.0,True
+Uttar Pradesh,Shamli,Khandhla APMC,Cucumbar(Kheera),Cucumbar,FAQ,2026-12-16,110.0,117.0,114.0,True
+Uttar Pradesh,Shamli,Khandhla APMC,Bhindi(Ladies Finger),Bhindi,FAQ,2026-12-16,1100.0,1130.0,1115.0,True
+Uttar Pradesh,Badaun,Dataganj APMC,Paddy(Common),Sarvati,FAQ,2026-12-16,3000.0,3600.0,3400.0,True
+Uttar Pradesh,Siddharth Nagar,Naugarh APMC,Apple,Delicious,Grade A,2026-12-16,9335.0,9360.0,9340.0,True
+Uttar Pradesh,Hamirpur,Raath APMC,Groundnut,Other,FAQ,2026-12-16,6000.0,6400.0,6279.79,True
+Uttar Pradesh,Agra,Samsabad APMC,Green Chilli,Green Chilly,Local,2026-12-16,1600.0,2000.0,1800.0,True
+Uttar Pradesh,Agra,Khairagarh APMC,Tomato,Tomato,FAQ,2026-12-16,1400.0,1500.0,1450.0,True
+Uttar Pradesh,Muzaffarnagar,Shahpur APMC,Gur(Jaggery),Other,FAQ,2026-12-16,4500.0,4500.0,4500.0,True
+Uttar Pradesh,Shravasti,Bhinga APMC,Paddy(Common),Common,FAQ,2026-12-16,2000.0,2000.0,2000.0,True
+Uttar Pradesh,Agra,Agra APMC,Tomato,Other,FAQ,2026-12-16,800.0,800.0,800.0,True
+Uttar Pradesh,Auraiya,Achalda APMC,Bajra(Pearl Millet/Cumbu),Other,FAQ,2026-12-16,2000.0,2000.0,2000.0,True
+Uttar Pradesh,Badaun,Babrala APMC,Wheat,Dara,Local,2026-12-16,2580.0,2600.0,2590.0,True
+Uttar Pradesh,Sambhal,Sambhal APMC,Bottle gourd,Bottle Gourd,FAQ,2026-12-16,1000.0,1100.0,1050.0,True
+Uttar Pradesh,Ambedkarnagar,Akbarpur APMC,Wheat,Dara,FAQ,2026-12-16,2700.0,2700.0,2700.0,True
+Uttar Pradesh,Bareilly,Anwala APMC,Paddy(Common),Other,FAQ,2026-12-16,3700.0,3700.0,3700.0,True
+Uttar Pradesh,Kanpur,Kanpur(Grain) APMC,Tomato,Other,FAQ,2026-12-16,2100.0,2100.0,2100.0,True
+Uttar Pradesh,Bijnor,Dhampur APMC,Gur(Jaggery),Other,FAQ,2026-12-16,4200.0,4200.0,4200.0,True
+Uttar Pradesh,Barabanki,Barabanki APMC,Paddy(Common),Common,FAQ,2026-12-16,2500.0,2500.0,2500.0,True
+Uttar Pradesh,Barabanki,Barabanki APMC,Rice,Common,FAQ,2026-12-16,2800.0,2800.0,2800.0,True
+Uttar Pradesh,Saharanpur,CHHUTMALPUR APMC,Cabbage,Cabbage,Local,2026-12-16,1000.0,1300.0,1100.0,True
+Uttar Pradesh,Saharanpur,CHHUTMALPUR APMC,Field Pea,Field Pea,Local,2026-12-16,1500.0,1800.0,1600.0,True
+Uttar Pradesh,Saharanpur,CHHUTMALPUR APMC,Spinach,Spinach,Local,2026-12-16,600.0,800.0,700.0,True
+Uttar Pradesh,Sitapur,Viswan APMC,Paddy(Common),Common,FAQ,2026-12-16,2100.0,2100.0,2100.0,True
+Uttar Pradesh,Kanpur,Choubepur APMC,Paddy(Common),Common,FAQ,2026-12-16,2050.0,2050.0,2050.0,True
+Uttar Pradesh,Hardoi,Madhoganj APMC,Maize,Other,FAQ,2026-12-16,2700.0,2700.0,2700.0,True
+Uttar Pradesh,Sitapur,Mehmoodabad APMC,Wood,Eucalyptus,FAQ,2026-12-16,700.0,700.0,700.0,True
+Uttar Pradesh,Mathura,Mathura APMC,Garlic,Other,FAQ,2026-12-16,16000.0,16000.0,16000.0,True
+Uttar Pradesh,Jhansi,Moth APMC,Paddy(Basmati),Basmati,FAQ,2026-12-16,4150.0,4200.0,4174.36,True
+Uttar Pradesh,Sonbhadra,Dudhi APMC,Raddish,Raddish,Local,2026-12-16,700.0,900.0,800.0,True
+Uttar Pradesh,Shravasti,Payagpur APMC,Paddy(Common),Common,FAQ,2026-12-16,2500.0,2500.0,2500.0,True
+Uttar Pradesh,Kanpur Dehat,Rura APMC,Wheat,Hybrid,FAQ,2026-12-16,2550.0,2550.0,2550.0,True
+Uttar Pradesh,Prayagraj,Prayagraj APMC,Potato,Other,FAQ,2026-12-16,700.0,750.0,712.38,True
+Uttar Pradesh,Prayagraj,Prayagraj APMC,Paddy(Common),Common,FAQ,2026-12-16,2150.0,2300.0,2215.66,True
+Uttar Pradesh,Hathras,Shadabad APMC,Bottle gourd,Bottle Gourd,Small,2026-12-16,600.0,700.0,650.0,True
+Uttar Pradesh,Bulandshahar,Siyana APMC,Potato,Other,FAQ,2026-12-16,500.0,500.0,500.0,True
+Uttar Pradesh,Firozabad,Sirsaganj APMC,Potato,Other,FAQ,2026-12-16,500.0,500.0,500.0,True
+Uttar Pradesh,Khiri (Lakhimpur),Tikonia APMC,Lemon,Lemon,Local,2026-12-16,4220.0,4250.0,4230.0,True
+Uttar Pradesh,Ghaziabad,Muradnagar APMC,Gur(Jaggery),Other,FAQ,2026-12-16,4350.0,4350.0,4350.0,True
+Uttar Pradesh,Balrampur,Tulsipur APMC,Bottle gourd,Bottle Gourd,FAQ,2026-12-16,1820.0,1880.0,1850.0,True
+Uttar Pradesh,Balrampur,Tulsipur APMC,Apple,Kasmir/Shimla - II,Medium,2026-12-16,7600.0,7700.0,7650.0,True
+Uttar Pradesh,Kanpur,Uttaripura APMC,Potato,Other,FAQ,2026-12-16,650.0,650.0,650.0,True
+Uttar Pradesh,Prayagraj,Ajuha APMC,Black Gram Dal(Urd Dal),Other,FAQ,2026-12-16,10000.0,10000.0,10000.0,True
+Uttar Pradesh,Kanpur,Baripaal APMC,Cabbage,Cabbage,Medium,2026-12-16,1200.0,1400.0,1300.0,True
+Uttar Pradesh,Kanpur,Baripaal APMC,Cauliflower,Cauliflower,Medium,2026-12-16,1200.0,1300.0,1250.0,True
+Uttar Pradesh,Kanpur,Baripaal APMC,Beetroot,Beetroot,Medium,2026-12-16,2000.0,2400.0,2200.0,True
+Uttar Pradesh,Bulandshahar,Gulavati APMC,Raddish,Raddish,FAQ,2026-12-16,1100.0,1300.0,1200.0,True
+Uttar Pradesh,Etawah,Jasvantnagar APMC,Bitter gourd,Bitter Gourd,Medium,2026-12-16,2610.0,2710.0,2660.0,True
+Uttar Pradesh,Hardoi,Hardoi APMC,Onion,Other,FAQ,2026-12-16,2300.0,2300.0,2300.0,True
+Uttar Pradesh,Lucknow,Lucknow APMC,Ginger(Green),Other,FAQ,2026-12-16,4000.0,4000.0,4000.0,True
+Uttar Pradesh,Jalaun (Orai),Madhogarh APMC,Bajra(Pearl Millet/Cumbu),Other,FAQ,2026-12-16,2500.0,2500.0,2500.0,True
+Uttar Pradesh,Amroha,Hasanpur APMC,Banana - Green,Banana - Green,Medium,2026-12-16,1850.0,2021.0,2000.0,True
+Uttar Pradesh,Amroha,Hasanpur APMC,Potato,Potato,Local,2026-12-16,810.0,830.0,820.0,True
+Uttar Pradesh,Amroha,Hasanpur APMC,Bottle gourd,Bottle Gourd,Local,2026-12-16,1450.0,1520.0,1500.0,True
+Uttar Pradesh,Amroha,Hasanpur APMC,Cucumbar(Kheera),Cucumbar,Medium,2026-12-16,1850.0,2020.0,2000.0,True
+Uttar Pradesh,Amroha,Hasanpur APMC,Pumpkin,Pumpkin,Medium,2026-12-16,1450.0,1520.0,1500.0,True
+Uttar Pradesh,Banda,Atarra APMC,Paddy(Common),Common,FAQ,2026-12-16,2600.0,2600.0,2600.0,True
+Uttar Pradesh,Chitrakut,Mau(Chitrakut) APMC,Wheat,Dara,FAQ,2026-12-16,2600.0,2600.0,2600.0,True
+Uttar Pradesh,Khiri (Lakhimpur),Maigalganj APMC,Banana - Green,Banana - Green,FAQ,2026-12-16,1300.0,1350.0,1325.0,True
+Uttar Pradesh,Sant Kabir Nagar,Khalilabad APMC,Cauliflower,Cauliflower,Medium,2026-12-16,1450.0,1600.0,1550.0,True
+Uttar Pradesh,Shamli,Khandhla APMC,Guava,Guava,Medium,2026-12-16,2900.0,2950.0,2925.0,True
+Uttar Pradesh,Shamli,Kairana APMC,Bhindi(Ladies Finger),Bhindi,FAQ,2026-12-16,1400.0,1500.0,1450.0,True
+Uttar Pradesh,Shamli,Kairana APMC,Guava,Guava,Medium,2026-12-16,1900.0,2000.0,1950.0,True
+Uttar Pradesh,Agra,Samsabad APMC,Onion,Onion,Local,2026-12-16,2000.0,2400.0,2200.0,True
+Uttar Pradesh,Agra,Khairagarh APMC,Bajra(Pearl Millet/Cumbu),Deshi,FAQ,2026-12-16,2500.0,2600.0,2550.0,True
+Uttar Pradesh,Agra,Khairagarh APMC,Mustard,Sarson(Black),FAQ,2026-12-16,9200.0,9400.0,9300.0,True
+Uttar Pradesh,Agra,Khairagarh APMC,Green Chilli,Green Chilly,FAQ,2026-12-16,3000.0,3100.0,3050.0,True
+Uttar Pradesh,Agra,Agra APMC,Potato,Other,FAQ,2026-12-16,500.0,500.0,500.0,True
+Uttar Pradesh,Maharajganj,Partaval APMC,Paddy(Common),Common,FAQ,2026-12-16,2200.0,2200.0,2200.0,True
+Uttar Pradesh,Auraiya,Achalda APMC,Paddy(Common),Other,FAQ,2026-12-16,2100.0,2100.0,2100.0,True
+Uttar Pradesh,Bhadohi(Sant Ravi Nagar),Gopiganj APMC,Paddy(Common),Common,FAQ,2026-12-16,2450.0,2600.0,2479.19,True
+Uttar Pradesh,Kanpur Dehat,Jhijhank APMC,Paddy(Common),Other,FAQ,2026-12-16,1800.0,1800.0,1800.0,True
+Uttar Pradesh,Aligarh,Khair APMC,Wheat,Other,FAQ,2026-12-16,2750.0,2750.0,2750.0,True
+Uttar Pradesh,Sambhal,Sambhal APMC,Apple,Apple,Grade A,2026-12-16,8500.0,8700.0,8600.0,True
+Uttar Pradesh,Sambhal,Sambhal APMC,Bhindi(Ladies Finger),Bhindi,FAQ,2026-12-16,1500.0,1700.0,1600.0,True
+Uttar Pradesh,Rampur,Tanda(Rampur) APMC,Wood,Other,FAQ,2026-12-16,800.0,800.0,800.0,True
+Uttar Pradesh,Bareilly,Anwala APMC,Brinjal,Brinjal,FAQ,2026-12-16,1000.0,1400.0,1200.0,True
+Uttar Pradesh,Sambhal,Muradabad APMC,Fish,Other,FAQ,2026-12-16,4000.0,4000.0,4000.0,True
+Uttar Pradesh,Varanasi,Varanasi APMC,Ginger(Green),Other,FAQ,2026-12-16,4000.0,4000.0,4000.0,True
+Uttar Pradesh,Bahraich,Bahraich APMC,Paddy(Common),Other,FAQ,2026-12-16,2000.0,2000.0,2000.0,True
+Uttar Pradesh,Balrampur,Balrampur APMC,Wheat,Deshi,FAQ,2026-12-16,2400.0,2425.0,2410.5,True
+Uttar Pradesh,Saharanpur,CHHUTMALPUR APMC,Carrot,Carrot,Local,2026-12-16,1000.0,1200.0,1100.0,True
+Uttar Pradesh,Saharanpur,CHHUTMALPUR APMC,Brinjal,Brinjal,Local,2026-12-16,600.0,800.0,700.0,True
+Uttar Pradesh,Saharanpur,CHHUTMALPUR APMC,Raddish,Raddish,Local,2026-12-16,450.0,600.0,500.0,True
+Uttar Pradesh,Chandauli,Chandoli APMC,Paddy(Common),Common,FAQ,2026-12-16,2440.0,2440.0,2440.0,True
+Uttar Pradesh,Sambhal,Chandausi APMC,Black Gram Dal(Urd Dal),Other,FAQ,2026-12-16,10275.0,10275.0,10275.0,True
+Uttar Pradesh,Deoria,Devariya APMC,Paddy(Common),Common,FAQ,2026-12-16,2200.0,2200.0,2200.0,True
+Uttar Pradesh,Deoria,Devariya APMC,Rice,Common,FAQ,2026-12-16,2500.0,2500.0,2500.0,True
+Uttar Pradesh,Deoria,Devariya APMC,Paddy(Basmati),SuperFine(Basmati),FAQ,2026-12-16,2200.0,2200.0,2200.0,True
+Uttar Pradesh,Ayodhya,Ayodhya APMC,Paddy(Common),Common,FAQ,2026-12-16,2250.0,2250.0,2250.0,True
+Uttar Pradesh,Prayagraj,Jasra APMC,Paddy(Common),Common,FAQ,2026-12-16,2441.0,2441.0,2441.0,True
+Uttar Pradesh,Mathura,Mathura APMC,Green Chilli,Other,FAQ,2026-12-16,1800.0,3000.0,2280.0,True
+Uttar Pradesh,Sonbhadra,Dudhi APMC,Cabbage,Cabbage,Local,2026-12-16,900.0,1100.0,1000.0,True
+Uttar Pradesh,Sonbhadra,Dudhi APMC,Green Chilli,Green Chilly,Local,2026-12-16,1800.0,2000.0,1900.0,True
+Uttar Pradesh,Sonbhadra,Dudhi APMC,Onion,Local,Medium,2026-12-16,3500.0,3700.0,3600.0,True
+Uttar Pradesh,Sonbhadra,Dudhi APMC,Season Leaves,Season Leaves,Local,2026-12-16,900.0,1100.0,1000.0,True
+Uttar Pradesh,Pratapgarh,Pratapgarh APMC,Paddy(Common),Common,FAQ,2026-12-16,1900.0,2400.0,2118.2,True
+Uttar Pradesh,Barabanki,Safdarganj APMC,Wheat,Dara,FAQ,2026-12-16,2700.0,2700.0,2700.0,True
+Uttar Pradesh,Amethi,Sultanpur APMC,Paddy(Common),Common,FAQ,2026-12-16,2050.0,2050.0,2050.0,True
+Uttar Pradesh,Kanpur,Baripaal APMC,Sweet Potato,Sweet Potato,Medium,2026-12-16,2000.0,2300.0,2200.0,True
+Uttar Pradesh,Bulandshahar,Gulavati APMC,Pumpkin,Pumpkin,FAQ,2026-12-16,1100.0,1300.0,1200.0,True
+Uttar Pradesh,Etawah,Jasvantnagar APMC,Bottle gourd,Bottle Gourd,Medium,2026-12-16,1515.0,1615.0,1565.0,True
+Uttar Pradesh,Etawah,Jasvantnagar APMC,Capsicum,Capsicum,Medium,2026-12-16,2720.0,2820.0,2770.0,True
+Uttar Pradesh,Badaun,Badayoun APMC,Tomato,Other,FAQ,2026-12-16,1500.0,1500.0,1500.0,True
+Uttar Pradesh,Amroha,Hasanpur APMC,Brinjal,Round/Long,Medium,2026-12-16,1450.0,1520.0,1500.0,True
+Uttar Pradesh,Amroha,Hasanpur APMC,Cauliflower,Local,Medium,2026-12-16,1450.0,1540.0,1500.0,True
+Uttar Pradesh,Khiri (Lakhimpur),Maigalganj APMC,Cabbage,Cabbage,FAQ,2026-12-16,480.0,515.0,500.0,True
+Uttar Pradesh,Khiri (Lakhimpur),Maigalganj APMC,Paddy(Common),Common,FAQ,2026-12-16,2040.0,2040.0,2040.0,True
+Uttar Pradesh,Sant Kabir Nagar,Khalilabad APMC,Wheat,Dara,FAQ,2026-12-16,2580.0,2580.0,2580.0,True
+Uttar Pradesh,Sant Kabir Nagar,Khalilabad APMC,Paddy(Common),Common,FAQ,2026-12-16,2180.0,2200.0,2193.68,True
+Uttar Pradesh,Sant Kabir Nagar,Khalilabad APMC,Brinjal,Brinjal,Medium,2026-12-16,1100.0,1250.0,1150.0,True
+Uttar Pradesh,Sant Kabir Nagar,Khalilabad APMC,Bottle gourd,Bottle Gourd,Medium,2026-12-16,1100.0,1150.0,1125.0,True
+Uttar Pradesh,Auraiya,Dibiapur APMC,Wood,Other,FAQ,2026-12-16,580.0,580.0,580.0,True
+Uttar Pradesh,Shamli,Khandhla APMC,Brinjal,Brinjal,FAQ,2026-12-16,200.0,220.0,210.0,True
+Uttar Pradesh,Shamli,Khandhla APMC,Sponge gourd,Sponge gourd,FAQ,2026-12-16,410.0,430.0,415.0,True
+Uttar Pradesh,Rampur,Bilaspur APMC,Apple,Other,Local,2026-12-16,4700.0,5100.0,4900.0,True
+Uttar Pradesh,Rampur,Bilaspur APMC,Banana,Other,Local,2026-12-16,1800.0,2000.0,1900.0,True
+Uttar Pradesh,Siddharth Nagar,Naugarh APMC,Pomegranate,Pomogranate,Grade A,2026-12-16,8720.0,8740.0,8730.0,True
+Uttar Pradesh,Hamirpur,Raath APMC,Peas(Dry),Other,FAQ,2026-12-16,3200.0,3200.0,3200.0,True
+Uttar Pradesh,Shamli,Kairana APMC,Lemon,Lemon,FAQ,2026-12-16,5000.0,5100.0,5050.0,True
+Uttar Pradesh,Shamli,Kairana APMC,Turnip,Turnip,FAQ,2026-12-16,1100.0,1200.0,1150.0,True
+Uttar Pradesh,Shamli,Kairana APMC,Brinjal,Round/Long,FAQ,2026-12-16,1000.0,1100.0,1050.0,True
+Uttar Pradesh,Agra,Samsabad APMC,Potato,Local,Local,2026-12-16,400.0,700.0,500.0,True
+Uttar Pradesh,Agra,Khairagarh APMC,Bajra(Pearl Millet/Cumbu),Other,FAQ,2026-12-16,2475.0,2500.0,2486.8,True
+Uttar Pradesh,Amroha,Dhanaura APMC,Potato,Other,FAQ,2026-12-16,700.0,700.0,700.0,True
+Uttar Pradesh,Azamgarh,Azamgarh APMC,Wheat,Dara,FAQ,2026-12-16,2585.0,2585.0,2585.0,True
+Uttar Pradesh,Azamgarh,Azamgarh APMC,Rice,Common,FAQ,2026-12-16,2500.0,2500.0,2500.0,True
+Uttar Pradesh,Farukhabad,Farukhabad APMC,Potato,Other,FAQ,2026-12-16,850.0,900.0,894.48,True
+Uttar Pradesh,Sambhal,Sambhal APMC,Brinjal,Brinjal,FAQ,2026-12-16,1100.0,1300.0,1200.0,True
+Uttar Pradesh,Ambedkarnagar,Akbarpur APMC,Paddy(Common),Common,FAQ,2026-12-16,2100.0,2250.0,2188.58,True
+Uttar Pradesh,Bareilly,Baheri APMC,Wood,Other,FAQ,2026-12-16,500.0,500.0,500.0,True
+Uttar Pradesh,Bareilly,Anwala APMC,Pumpkin,Pumpkin,FAQ,2026-12-16,1200.0,1500.0,1400.0,True
+Uttar Pradesh,Bareilly,Anwala APMC,Cauliflower,Cauliflower,FAQ,2026-12-16,800.0,1200.0,1000.0,True
+Uttar Pradesh,Etawah,Etawah APMC,Firewood,Firewood,FAQ,2026-12-16,382.0,382.0,382.0,True
+Uttar Pradesh,Kanpur,Kanpur(Grain) APMC,Coriander(Leaves),Other,FAQ,2026-12-16,8500.0,8500.0,8500.0,True
+Uttar Pradesh,Shahjahanpur,Shahjahanpur APMC,Potato,Other,FAQ,2026-12-16,600.0,600.0,600.0,True
+Uttar Pradesh,Sitapur,Sitapur APMC,Wood,Other,FAQ,2026-12-16,500.0,500.0,500.0,True
+Uttar Pradesh,Varanasi,Varanasi APMC,Paddy(Common),Common,FAQ,2026-12-16,2500.0,2500.0,2500.0,True
+Uttar Pradesh,Balrampur,Balrampur APMC,Rice,Hamsa St.,FAQ,2026-12-16,2100.0,2100.0,2100.0,True
+Uttar Pradesh,Balrampur,Balrampur APMC,Rice,Sona Raw Old,FAQ,2026-12-16,2100.0,2100.0,2100.0,True
+Uttar Pradesh,Unnao,Bangarmau APMC,Wood,Other,FAQ,2026-12-16,450.0,830.0,501.11,True
+Uttar Pradesh,Barabanki,Barabanki APMC,Wheat,Dara,FAQ,2026-12-16,2700.0,2700.0,2700.0,True
+Uttar Pradesh,Saharanpur,CHHUTMALPUR APMC,Cauliflower,Cauliflower,Local,2026-12-16,600.0,800.0,700.0,True
+Uttar Pradesh,Saharanpur,CHHUTMALPUR APMC,Lemon,Lemon,Local,2026-12-16,2200.0,2400.0,2300.0,True
+Uttar Pradesh,Sitapur,Viswan APMC,Gur(Jaggery),Other,FAQ,2026-12-16,3800.0,3800.0,3800.0,True
+Uttar Pradesh,Gonda,Colonelganj APMC,Wood,Other,FAQ,2026-12-16,400.0,400.0,400.0,True
+Uttar Pradesh,Ghaziabad,Hapur APMC,Paddy(Basmati),Basmati,FAQ,2026-12-16,4000.0,4000.0,4000.0,True
+Uttar Pradesh,Jalaun (Orai),Jalaun APMC,Paddy(Basmati),SuperFine(Basmati),FAQ,2026-12-16,4630.0,4640.0,4638.33,True
+Uttar Pradesh,Sitapur,Mehmoodabad APMC,Wood,Other,FAQ,2026-12-16,967.9,967.9,967.9,True
+Uttar Pradesh,Mathura,Mathura APMC,Lemon,Other,FAQ,2026-12-16,7000.0,7000.0,7000.0,True
+Uttar Pradesh,Sonbhadra,Dudhi APMC,Cauliflower,Cauliflower,Local,2026-12-16,1200.0,1400.0,1300.0,True
+Uttar Pradesh,Sonbhadra,Dudhi APMC,Carrot,Carrot,Local,2026-12-16,1000.0,1200.0,1100.0,True
+Uttar Pradesh,Kanpur Dehat,Rura APMC,Wheat,Other,FAQ,2026-12-16,2700.0,2700.0,2700.0,True
+Uttar Pradesh,Raebarelli,Raibareilly APMC,Wood,Eucalyptus,FAQ,2026-12-16,625.0,625.0,625.0,True
+Uttar Pradesh,Sonbhadra,Robertsganj APMC,Tomato,Other,FAQ,2026-12-16,800.0,800.0,800.0,True
+Uttar Pradesh,Hathras,Shadabad APMC,Brinjal,Brinjal,Small,2026-12-16,600.0,700.0,650.0,True
+Uttar Pradesh,Siddharth Nagar,Sahiyapur APMC,Paddy(Common),Common,FAQ,2026-12-16,2470.0,2470.0,2470.0,True
+Uttar Pradesh,Khiri (Lakhimpur),Tikonia APMC,Cauliflower,Cauliflower,Local,2026-12-16,1240.0,1280.0,1260.0,True
+Uttar Pradesh,Khiri (Lakhimpur),Tikonia APMC,Brinjal,Brinjal,Local,2026-12-16,1240.0,1350.0,1260.0,True
+Uttar Pradesh,Khiri (Lakhimpur),Tikonia APMC,Cabbage,Cabbage,Local,2026-12-16,680.0,750.0,720.0,True
+Uttar Pradesh,Balrampur,Tulsipur APMC,Lentil(Masur)(Whole),Masoor Gola,FAQ,2026-12-16,8200.0,8270.0,8250.0,True
+Uttar Pradesh,Balrampur,Tulsipur APMC,Pumpkin,Pumpkin,FAQ,2026-12-16,1800.0,1880.0,1840.0,True
+Uttar Pradesh,Sambhal,Bhehjoi APMC,Paddy(Basmati),Basmati,Local,2026-12-16,2500.0,3000.0,2750.0,True
+Uttar Pradesh,Kanpur,Baripaal APMC,Guava,Guava,Medium,2026-12-16,1400.0,1600.0,1500.0,True
+Uttar Pradesh,Kanpur,Baripaal APMC,Raddish,Raddish,Medium,2026-12-16,700.0,750.0,720.0,True
+Uttar Pradesh,Kannuj,Kannauj APMC,Potato,Other,FAQ,2026-12-16,800.0,800.0,800.0,True
+Uttar Pradesh,Kannuj,Kannauj APMC,Paddy(Common),Common,FAQ,2026-12-16,2100.0,2100.0,2100.0,True
+Uttar Pradesh,Etawah,Jasvantnagar APMC,Brinjal,Round/Long,Medium,2026-12-16,1675.0,1775.0,1725.0,True
+Uttar Pradesh,Hardoi,Hardoi APMC,Tomato,Other,FAQ,2026-12-16,1500.0,1500.0,1500.0,True
+Uttar Pradesh,Firozabad,Firozabad APMC,Potato,Other,FAQ,2026-12-16,500.0,500.0,500.0,True
+Uttar Pradesh,Amroha,Amroha APMC,Tomato,Other,FAQ,2026-12-16,800.0,800.0,800.0,True
+Uttar Pradesh,Amroha,Amroha APMC,Wood,Other,FAQ,2026-12-16,500.0,500.0,500.0,True
+Uttar Pradesh,Amroha,Hasanpur APMC,Capsicum,Capsicum,Medium,2026-12-16,1450.0,1520.0,1500.0,True
+Uttar Pradesh,Amroha,Hasanpur APMC,Spinach,Other,Medium,2026-12-16,1450.0,1520.0,1500.0,True
+Uttar Pradesh,Amroha,Hasanpur APMC,Sponge gourd,Other,Medium,2026-12-16,1450.0,1520.0,1500.0,True
+Uttar Pradesh,Banda,Atarra APMC,Wheat,Dara,FAQ,2026-12-16,2500.0,2500.0,2500.0,True
+Uttar Pradesh,Khiri (Lakhimpur),Maigalganj APMC,Cucumbar(Kheera),Cucumbar,FAQ,2026-12-16,400.0,430.0,415.0,True
+Uttar Pradesh,Khiri (Lakhimpur),Maigalganj APMC,Bhindi(Ladies Finger),Bhindi,FAQ,2026-12-16,1750.0,1790.0,1770.0,True
+Uttar Pradesh,Khiri (Lakhimpur),Maigalganj APMC,Bottle gourd,Bottle Gourd,FAQ,2026-12-16,600.0,620.0,610.0,True
+Uttar Pradesh,Khiri (Lakhimpur),Maigalganj APMC,Brinjal,Round/Long,FAQ,2026-12-16,660.0,700.0,680.0,True
+Uttar Pradesh,Khiri (Lakhimpur),Maigalganj APMC,Cauliflower,Cauliflower,FAQ,2026-12-16,1040.0,1080.0,1060.0,True
+Uttar Pradesh,Sant Kabir Nagar,Khalilabad APMC,Pumpkin,Pumpkin,Medium,2026-12-16,1000.0,1100.0,1050.0,True
+Uttar Pradesh,Sant Kabir Nagar,Khalilabad APMC,Carrot,Carrot,Medium,2026-12-16,1160.0,1200.0,1180.0,True
+Uttar Pradesh,Auraiya,Dibiapur APMC,Paddy(Common),Common,FAQ,2026-12-16,1800.0,1800.0,1800.0,True
+Uttar Pradesh,Shamli,Khandhla APMC,Apple,Delicious,Medium,2026-12-16,7600.0,7700.0,7650.0,True
+Uttar Pradesh,Shamli,Khandhla APMC,Papaya,Papaya,Medium,2026-12-16,1000.0,1020.0,1010.0,True
+Uttar Pradesh,Shamli,Khandhla APMC,Cabbage,Cabbage,FAQ,2026-12-16,130.0,137.0,134.0,True
+Uttar Pradesh,Siddharth Nagar,Naugarh APMC,Banana,Other,Grade A,2026-12-16,1580.0,1595.0,1590.0,True
+Uttar Pradesh,Lucknow,Banthara APMC,Mentha Oil,Other,FAQ,2026-12-16,138000.0,138000.0,138000.0,True
+Uttar Pradesh,Shamli,Kairana APMC,Sweet Potato,Sweet Potato,FAQ,2026-12-16,1800.0,1900.0,1850.0,True
+Uttar Pradesh,Shamli,Kairana APMC,Pumpkin,Pumpkin,FAQ,2026-12-16,1100.0,1200.0,1150.0,True
+Uttar Pradesh,Shamli,Kairana APMC,Cabbage,Cabbage,FAQ,2026-12-16,1100.0,1200.0,1150.0,True
+Uttar Pradesh,Agra,Samsabad APMC,Tomato,Hybrid,Local,2026-12-16,900.0,1100.0,1000.0,True
+Uttar Pradesh,Agra,Samsabad APMC,Garlic,Garlic,Local,2026-12-16,7000.0,9000.0,8000.0,True
+Uttar Pradesh,Agra,Khairagarh APMC,Potato,Desi,FAQ,2026-12-16,600.0,700.0,650.0,True
+Uttar Pradesh,Agra,Agra APMC,Green Chilli,Other,FAQ,2026-12-16,1300.0,1300.0,1300.0,True
+Uttar Pradesh,Fatehpur,Jahanabad APMC,Wheat,Dara Mill Quality,FAQ,2026-12-16,2500.0,2500.0,2500.0,True
+Uttar Pradesh,Prayagraj,Jasra APMC,Wheat,Dara,FAQ,2026-12-16,2400.0,2400.0,2400.0,True
+Uttar Pradesh,Fatehpur,Kishunpur APMC,Paddy(Common),Common,FAQ,2026-12-16,2000.0,2000.0,2000.0,True
+Uttar Pradesh,Mahoba,Mahoba APMC,Red gram/Arhar/Tur(whole),Other,FAQ,2026-12-16,6000.0,6250.0,6084.34,True
+Uttar Pradesh,Mathura,Mathura APMC,Potato,Other,FAQ,2026-12-16,700.0,700.0,700.0,True
+Uttar Pradesh,Hamirpur,Muskara APMC,"Sesamum(Sesame,Gingelly,Til)",Other,FAQ,2026-12-16,13500.0,13600.0,13539.68,True
+Uttar Pradesh,Sonbhadra,Dudhi APMC,Brinjal,Brinjal,Local,2026-12-16,800.0,1000.0,900.0,True
+Uttar Pradesh,Sonbhadra,Dudhi APMC,Potato,Potato,Local,2026-12-16,1000.0,1200.0,1100.0,True
+Uttar Pradesh,Sonbhadra,Dudhi APMC,Tomato,Other,FAQ,2026-12-16,2000.0,2000.0,2000.0,True
+Uttar Pradesh,Barabanki,Safdarganj APMC,Paddy(Common),Common,FAQ,2026-12-16,2200.0,2200.0,2200.0,True
+Uttar Pradesh,Badaun,Bisoli APMC,Paddy(Basmati),Basmati,FAQ,2026-12-16,3200.0,3200.0,3200.0,True
+Uttar Pradesh,Kanpur,Uttaripura APMC,Paddy(Common),Common,FAQ,2026-12-16,2100.0,2100.0,2100.0,True
+Uttar Pradesh,Sambhal,Bhehjoi APMC,Bajra(Pearl Millet/Cumbu),Hybrid,Local,2026-12-16,2555.0,2580.0,2560.0,True
+Uttar Pradesh,Kanpur,Baripaal APMC,Banana,Other,Medium,2026-12-16,1600.0,1800.0,1700.0,True
+Uttar Pradesh,Kanpur,Baripaal APMC,Papaya,Other,Medium,2026-12-16,2000.0,2400.0,2200.0,True
+Uttar Pradesh,Kanpur,Baripaal APMC,Brinjal,Brinjal,Medium,2026-12-16,1300.0,1500.0,1400.0,True
+Uttar Pradesh,Kanpur,Baripaal APMC,Peas Wet,Peas Wet,Medium,2026-12-16,1600.0,1800.0,1700.0,True
+Uttar Pradesh,Kanpur,Baripaal APMC,Capsicum,Capsicum,Medium,2026-12-16,2200.0,2400.0,2300.0,True
+Uttar Pradesh,Bulandshahar,Gulavati APMC,Brinjal,Brinjal,FAQ,2026-12-16,1500.0,1700.0,1600.0,True
+Uttar Pradesh,Khiri (Lakhimpur),Maigalganj APMC,Pumpkin,Pumpkin,FAQ,2026-12-16,400.0,430.0,415.0,True
+Uttar Pradesh,Unnao,Purwa APMC,Rice,Common,FAQ,2026-12-16,2700.0,2700.0,2700.0,True
+Uttar Pradesh,Sant Kabir Nagar,Khalilabad APMC,Raddish,Raddish,Medium,2026-12-16,800.0,1000.0,900.0,True
+Uttar Pradesh,Kanpur Dehat,Pukharayan APMC,Bajra(Pearl Millet/Cumbu),Other,FAQ,2026-12-16,2600.0,2600.0,2600.0,True
+Uttar Pradesh,Auraiya,Dibiapur APMC,Wheat,Dara,FAQ,2026-12-16,2550.0,2550.0,2550.0,True
+Uttar Pradesh,Shamli,Khandhla APMC,Bitter gourd,Bitter Gourd,FAQ,2026-12-16,2000.0,2020.0,2010.0,True
+Uttar Pradesh,Shamli,Khandhla APMC,Lemon,Lemon,FAQ,2026-12-16,3400.0,3430.0,3415.0,True
+Uttar Pradesh,Shamli,Khandhla APMC,Bottle gourd,Bottle Gourd,FAQ,2026-12-16,500.0,510.0,505.0,True
+Uttar Pradesh,Siddharth Nagar,Naugarh APMC,Mousambi(Sweet Lime),Mousambi,Grade A,2026-12-16,3560.0,3590.0,3580.0,True
+Uttar Pradesh,Mainpuri,Bewar APMC,Potato,Other,FAQ,2026-12-16,500.0,500.0,500.0,True
+Uttar Pradesh,Shahjahanpur,Jalalabad APMC,Wheat,Dara,FAQ,2026-12-16,2550.0,2550.0,2550.0,True
+Uttar Pradesh,Shamli,Kairana APMC,Apple,Other,Medium,2026-12-16,2900.0,3000.0,2950.0,True
+Uttar Pradesh,Shamli,Kairana APMC,Raddish,Raddish,FAQ,2026-12-16,900.0,1000.0,950.0,True
+Uttar Pradesh,Shamli,Kairana APMC,Cauliflower,Cauliflower,FAQ,2026-12-16,700.0,800.0,750.0,True
+Uttar Pradesh,Shamli,Kairana APMC,Bottle gourd,Bottle Gourd,FAQ,2026-12-16,1200.0,1300.0,1250.0,True
+Uttar Pradesh,Shamli,Kairana APMC,Carrot,Carrot,FAQ,2026-12-16,1200.0,1300.0,1250.0,True
+Uttar Pradesh,Agra,Samsabad APMC,Ginger(Green),Green Ginger,Local,2026-12-16,4800.0,5200.0,5000.0,True
+Uttar Pradesh,Hardoi,Hardoi APMC,Wheat,Dara,FAQ,2026-12-16,2500.0,2500.0,2500.0,True
+Uttar Pradesh,Lucknow,Lucknow APMC,Chili Red,Other,FAQ,2026-12-16,9000.0,9000.0,9000.0,True
+Uttar Pradesh,Mainpuri,Mainpuri APMC,Potato,Other,FAQ,2026-12-16,500.0,500.0,500.0,True
+Uttar Pradesh,Badaun,Badayoun APMC,Onion,Other,FAQ,2026-12-16,2000.0,2000.0,2000.0,True
+Uttar Pradesh,Amroha,Hasanpur APMC,Bitter gourd,Bitter Gourd,Medium,2026-12-16,1450.0,1500.0,1500.0,True
+Uttar Pradesh,Amroha,Hasanpur APMC,Bhindi(Ladies Finger),Bhindi,Medium,2026-12-16,2500.0,3010.0,3000.0,True
+Uttar Pradesh,Shahjahanpur,Shahjahanpur APMC,Wood,Other,FAQ,2026-12-16,500.0,500.0,500.0,True
+Uttar Pradesh,Varanasi,Varanasi APMC,Onion,Other,FAQ,2026-12-16,2500.0,2500.0,2500.0,True
+Uttar Pradesh,Varanasi,Varanasi APMC,Rice,Common,FAQ,2026-12-16,3650.0,6965.0,6170.56,True
+Uttar Pradesh,Varanasi,Varanasi APMC,Garlic,Other,FAQ,2026-12-16,8500.0,8500.0,8500.0,True
+Uttar Pradesh,Bijnor,Dhampur APMC,Khandsari(Desi Khand),Other,FAQ,2026-12-16,4500.0,4500.0,4500.0,True
+Uttar Pradesh,Unnao,Bangarmau APMC,Paddy(Common),Common,FAQ,2026-12-16,2100.0,2100.0,2100.0,True
+Uttar Pradesh,Saharanpur,CHHUTMALPUR APMC,Bottle gourd,Bottle Gourd,Local,2026-12-16,1000.0,1200.0,1100.0,True
+Uttar Pradesh,Saharanpur,CHHUTMALPUR APMC,Cucumbar(Kheera),Cucumbar,Local,2026-12-16,1300.0,1600.0,1400.0,True
+Uttar Pradesh,Saharanpur,CHHUTMALPUR APMC,Sweet Potato,Sweet Potato,Local,2026-12-16,1300.0,1600.0,1400.0,True
+Uttar Pradesh,Saharanpur,CHHUTMALPUR APMC,Turnip,Turnip,Local,2026-12-16,400.0,600.0,500.0,True
+Uttar Pradesh,Sitapur,Viswan APMC,Wood,Other,FAQ,2026-12-16,460.0,470.0,464.97,True
+Uttar Pradesh,Raebarelli,Bachranwa APMC,Wheat,Dara,FAQ,2026-12-16,2450.0,2460.0,2455.06,True
+Uttar Pradesh,Mirzapur,Ahirora APMC,Paddy(Common),Common,FAQ,2026-12-16,2445.0,2450.0,2449.13,True
+Uttar Pradesh,Badaun,Babrala APMC,Wood,Eucalyptus,Local,2026-12-16,580.0,600.0,590.0,True
+Uttar Pradesh,Mainpuri,Ghiraur APMC,Garlic,Other,FAQ,2026-12-16,8000.0,8000.0,8000.0,True
+Uttar Pradesh,Mainpuri,Ghiraur APMC,Potato,Other,FAQ,2026-12-16,500.0,500.0,500.0,True
+Uttar Pradesh,Hamirpur,Maudaha APMC,Firewood,Firewood,FAQ,2026-12-16,430.0,430.0,430.0,True
+Uttar Pradesh,Sambhal,Sambhal APMC,Paddy(Basmati),Basmati,FAQ,2026-12-16,2850.0,2950.0,2900.0,True
+Uttar Pradesh,Bareilly,Anwala APMC,Bottle gourd,Bottle Gourd,FAQ,2026-12-16,1200.0,1500.0,1400.0,True
+Uttar Pradesh,Bareilly,Anwala APMC,Cabbage,Cabbage,FAQ,2026-12-16,800.0,1200.0,1000.0,True
+Uttar Pradesh,Etawah,Etawah APMC,Onion,Other,FAQ,2026-12-16,2501.0,2501.0,2501.0,True
